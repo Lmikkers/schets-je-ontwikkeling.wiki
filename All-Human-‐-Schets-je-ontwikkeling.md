@@ -1,8 +1,11 @@
 ## 1. Verzamelen van informatie voor jouw praatplaat
 
+Ik heb op een A3 post-its geplakt en heb ze onderverdeeld in: School, Werk en Privé. Hieronder zie je een foto van het resultaat. Bij 2 ben ik ze gaan structureren. 
+
 <img width="750" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/f06ffc7a-9f87-45f1-a562-8b6e4c9ef21f">
 
 
 ## 2. Structureren
+Ik heb een tijdlijn gemaakt van het eerste jaar, eerste semester en tweede semester (horizontaal). En verticaal zie je boven "Gaat goed" en onder de tijdlijn staat "Valkuilen". Die zie je alleen niet goed door de post-its. Bovenkant van de tijdlijn staat dus wat er goed ging en daaronder de valkuilen (verticaal).
 
 <img width="750" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/d07443bd-98d6-4445-8a35-ac6322ccf572">
