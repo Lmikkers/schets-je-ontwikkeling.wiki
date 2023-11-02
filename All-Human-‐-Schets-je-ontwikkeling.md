@@ -32,3 +32,5 @@ Ik heb een tijdlijn gemaakt van het eerste jaar, eerste semester en tweede semes
 
 
 
+## Een idee uitwerken (convergeren)
+
