@@ -44,5 +44,7 @@ Voor het maken van een kleuren plan, heb ik eerst gekeken welke kleuren ik wilde
 
 **Kleuren plan**
 
+Uiteindelijk heb ik voor de roze kleur en gele kleur gekozen, zodat de 2 kleuren van elkaar af springen en dit paste goed in mijn ontwerp. (geel gebruik voor de bliksem en zon).
+
 <img width="500" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/d637cc5c-22a1-41b7-a450-d5888dd8f1cb">
 
