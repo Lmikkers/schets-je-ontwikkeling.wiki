@@ -19,12 +19,12 @@ Ik heb een tijdlijn gemaakt van het eerste jaar, eerste semester en tweede semes
 
 
 
-**2. Zeilen op de zee
+**2. Zeilen op de zee**
 <img width="750" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/7552644d-51ae-4425-ad46-5a1caaca9ca8">
 
 
 
-**3. Raket door de ruimte
+**3. Raket door de ruimte**
 <img width="750" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/fe315f52-204a-4fb2-97a5-ee8e80518492">
 
 
