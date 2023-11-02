@@ -38,3 +38,7 @@ De tekening die mij het meest aansprak en die ik het leukst vind heb ik wat duid
 
 ## Een idee uitwerken (convergeren)
 
+** Kleuren plan **
+
+<img width="500" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/d637cc5c-22a1-41b7-a450-d5888dd8f1cb">
+
