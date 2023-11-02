@@ -31,6 +31,10 @@ Ik heb een tijdlijn gemaakt van het eerste jaar, eerste semester en tweede semes
 <img width="750" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/fe315f52-204a-4fb2-97a5-ee8e80518492">
 
 
+De tekening die mij het meest aansprak en die ik het leukst vind heb ik wat duidelijker uitgewerkt:
+
+<img width="750" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/ad6b9941-707a-4ce5-b827-14cb2d825f19">
+
 
 ## Een idee uitwerken (convergeren)
 
