@@ -37,6 +37,10 @@ De tekening die mij het meest aansprak en die ik het leukst vind heb ik wat duid
 
 
 ## Een idee uitwerken (convergeren)
+Voor het maken van een kleuren plan, heb ik eerst gekeken welke kleuren ik wilde gebruiken en heb dit ook op papier gezet:
+<img width="350" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/49ccadc4-7d62-47c6-9363-69c05a2c63ab">
+<img width="350" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/ab536c8b-afc9-45c0-bf3d-acdfe9c4e77e">
+
 
 **Kleuren plan**
 
