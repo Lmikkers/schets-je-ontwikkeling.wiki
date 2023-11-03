@@ -16,24 +16,19 @@ Ik heb een tijdlijn gemaakt van het eerste jaar, eerste semester en tweede semes
 
 **1. Ballon vlucht**
 
-<img width="750" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/9752aa13-c648-4322-81e2-35c1e0c8d2af">
+<img width="750" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/ad6b9941-707a-4ce5-b827-14cb2d825f19">
 
 
 
 **2. Zeilen op de zee**
 
-<img width="750" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/7552644d-51ae-4425-ad46-5a1caaca9ca8">
+<img width="750" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/254675db-7c88-494d-ab2e-0228cfffc04f">
 
 
 
 **3. Raket door de ruimte**
 
-<img width="750" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/fe315f52-204a-4fb2-97a5-ee8e80518492">
-
-
-De tekening die mij het meest aansprak en die ik het leukst vind heb ik wat duidelijker uitgewerkt:
-
-<img width="750" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/ad6b9941-707a-4ce5-b827-14cb2d825f19">
+<img width="750" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/3b0e15a3-e3dd-4029-8de3-553a99f4383b">
 
 
 ## 4. Een idee uitwerken (convergeren)
