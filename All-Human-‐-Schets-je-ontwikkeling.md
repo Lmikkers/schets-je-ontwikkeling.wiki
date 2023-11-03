@@ -52,7 +52,12 @@ Uiteindelijk heb ik voor de roze kleur en gele kleur gekozen, zodat de 2 kleuren
 
 ### Praatplaat
 In de praatplaat zie je een luchtballon die de vaart van FDND "Ups and Downs" vaart. Je ziet links d.m.v. lucht voor de ballon, wat mij in het begin heeft geholpen met de start van de opleiding.
+
 In het midden zie je 2 grote donder wolken, daarin staat: niet naar school gaan en geen motivatie. Ik had toen een "down" moment, ik had namelijk geen motivatie om naar school te gaan, ondanks ik de opleiding zelf wel erg leuk vond. Ik deed soms liever mijn werk thuis dan op school, maar hierdoor loop je toch achter en laat je je gezicht niet zien. Dit moet veranderen. 
+
 Ook zie je een wolkje bewijslast goed documenteren, die heb ik tussen semester 1 en 2 gezet, omdat dit denk ik een dingetje blijft en daar mag ik wel meer aandacht aan besteden, want dat is een belangrijk punt in deze opleiding.
+
 Rechts zie je een zon en daarin heb ik gezet wat mij "ups" geven en waar in naar uit kijk.
+
+
 <img width="750" alt="image" src="https://github.com/Lmikkers/schets-je-ontwikkeling/assets/94455811/8249dd83-38a0-4ced-95dc-03a294f10afa">
